@@ -114,9 +114,13 @@ Responsible AI
 Domain Expertise
 
 🛡️  Responsible AI & Content Safety      ██████████████████░░  90%
+
 🔍  LLM Evaluation & Red-Teaming         █████████████████░░░  85%
+
 📊  Anomaly Detection & Fraud ML         ████████████████████  95%
+
 👁️  Computer Vision                      ████████████████░░░░  80%
+
 ⚙️  MLOps & Production ML               ███████████████░░░░░  75%
 
 
